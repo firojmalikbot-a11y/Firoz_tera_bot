@@ -1,9 +1,32 @@
+m
 services:
-  - type: worker
+  - type: web
     name: terabox-downloader-bot
     runtime: python
+    plan: free
+
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
+
     envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+
       - key: BOT_TOKEN
         sync: false
+
+      - key: MONGO_URI
+        sync: false
+
+      - key: DB_CHANNEL_ID
+        sync: false
+
+      - key: ADMIN_IDS
+        sync: false
+
+      - key: WEBHOOK_PATH
+        sync: false
+
+      - key: WEBHOOK_SECRET
+        sync: false
+        
