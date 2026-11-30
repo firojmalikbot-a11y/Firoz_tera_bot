@@ -138,8 +138,10 @@ def valid_link(text):
         allowed_domains = {
             "terabox.com",
             "1024tera.com",
+            "1024terabox.com",
             "teraboxapp.com",
             "dubox.com",
+            "www.1024terabox.com",
         }
 
         if parsed.scheme not in ("http", "https"):
